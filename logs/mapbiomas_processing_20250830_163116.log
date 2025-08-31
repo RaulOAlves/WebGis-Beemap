@@ -1,0 +1,10 @@
+2025-08-30 16:31:16,058 - INFO - MapBiomasProcessor inicializado com sucesso
+2025-08-30 16:31:16,059 - INFO - Criando tabela principal otimizada...
+2025-08-30 16:31:18,346 - INFO - ✅ Tabela principal criada com sucesso!
+2025-08-30 16:31:18,347 - INFO - 🚀 Processando São João da Boa Vista - SP para o ano 2022
+2025-08-30 16:31:18,347 - INFO - Verificando tabela de hierarquia...
+2025-08-30 16:31:19,707 - INFO - ✅ Hierarquia OK - 34 classes encontradas
+2025-08-30 16:31:19,861 - INFO - Buscando município: São João da Boa Vista - SP
+2025-08-30 16:31:19,862 - INFO - Baixando municípios do estado SP (código 35)...
+2025-08-30 16:31:19,862 - ERROR - Erro ao buscar município: read_municipality() got an unexpected keyword argument 'code_state'
+2025-08-30 16:31:19,862 - ERROR - Erro ao processar São João da Boa Vista: read_municipality() got an unexpected keyword argument 'code_state'

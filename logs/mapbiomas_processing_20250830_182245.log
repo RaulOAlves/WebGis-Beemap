@@ -1,0 +1,9 @@
+2025-08-30 18:22:45,812 - INFO - ✅ MapBiomasProcessor inicializado com sucesso
+2025-08-30 18:22:45,812 - INFO - 📁 Diretório temp: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp
+2025-08-30 18:22:45,812 - INFO - 📁 Pasta rasters: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters
+2025-08-30 18:22:45,812 - INFO - 📁 Pasta clips: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/clips
+2025-08-30 18:22:45,812 - INFO - 🌐 URL base MapBiomas: https://storage.googleapis.com/mapbiomas-public/initiatives/brasil/collection_10/lulc/coverage/
+2025-08-30 18:22:45,812 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2022.tif
+2025-08-30 18:22:45,896 - INFO - Arquivo brazil_coverage_2022.tif já existe e é válido (0.74 GB)
+2025-08-30 18:22:45,897 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2023.tif
+2025-08-30 18:22:45,898 - INFO - Arquivo brazil_coverage_2023.tif já existe e é válido (0.74 GB)

@@ -1,0 +1,116 @@
+2025-08-30 18:46:51,656 - INFO - ✅ MapBiomasProcessor inicializado com sucesso
+2025-08-30 18:46:51,656 - INFO - 📁 Diretório temp: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp
+2025-08-30 18:46:51,656 - INFO - 📁 Pasta rasters: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters
+2025-08-30 18:46:51,657 - INFO - 📁 Pasta clips: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/clips
+2025-08-30 18:46:51,657 - INFO - 🌐 URL base MapBiomas: https://storage.googleapis.com/mapbiomas-public/initiatives/brasil/collection_10/lulc/coverage/
+2025-08-30 18:46:51,657 - INFO - Criando tabela principal otimizada...
+2025-08-30 18:46:53,489 - INFO - ✅ Constraint única já existe
+2025-08-30 18:46:53,627 - INFO - ✅ Tabela principal criada com sucesso!
+2025-08-30 18:46:53,627 - INFO - 🚀 PROCESSANDO SÉRIE HISTÓRICA COMPLETA PARA MUNICÍPIO
+2025-08-30 18:46:53,627 - INFO - 🏛️ Município: São João da Boa Vista - SP
+2025-08-30 18:46:53,628 - INFO - 📅 Anos: 1985-2024 (40 anos)
+2025-08-30 18:46:53,628 - INFO - ⏱️ Estimativa: 40 downloads de rasters (~32.0 GB temporários)
+2025-08-30 18:46:53,628 - INFO - 🗑️ Rasters serão automaticamente removidos após cada ano
+2025-08-30 18:46:58,175 - INFO - Verificando tabela de hierarquia...
+2025-08-30 18:46:59,408 - INFO - ✅ Hierarquia OK - 39 classes encontradas
+2025-08-30 18:46:59,592 - INFO - Buscando município: São João da Boa Vista - SP
+2025-08-30 18:46:59,592 - INFO - Baixando municípios do estado SP...
+2025-08-30 18:47:01,122 - INFO - ✅ Município encontrado: São João Da Boa Vista (código: 3549102.0)
+2025-08-30 18:47:01,122 - INFO - ✅ Município encontrado: São João Da Boa Vista (código: 3549102.0)
+2025-08-30 18:47:01,122 - INFO - 
+=== [2.5%] PROCESSANDO ANO 1985 ===
+2025-08-30 18:47:02,368 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1985.tif
+2025-08-30 18:47:02,368 - INFO - Baixando dados MapBiomas para o ano 1985...
+2025-08-30 18:49:47,335 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1985.tif (0.67 GB)
+2025-08-30 18:49:47,418 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 18:49:49,705 - INFO - Gerados 16 polígonos para São João Da Boa Vista
+2025-08-30 18:49:55,690 - INFO - ✅ 16 registros inseridos/atualizados
+2025-08-30 18:49:55,702 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 18:49:55,706 - INFO - 🗑️ Raster limpo: brazil_coverage_1985.tif (681.0 MB liberados)
+2025-08-30 18:49:55,706 - INFO - ✅ Ano 1985 processado com sucesso!
+2025-08-30 18:49:55,706 - INFO - 
+=== [5.0%] PROCESSANDO ANO 1986 ===
+2025-08-30 18:49:56,825 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1986.tif
+2025-08-30 18:49:56,825 - INFO - Baixando dados MapBiomas para o ano 1986...
+2025-08-30 18:52:35,214 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1986.tif (0.67 GB)
+2025-08-30 18:52:35,226 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 18:52:37,298 - INFO - Gerados 15 polígonos para São João Da Boa Vista
+2025-08-30 18:52:44,781 - INFO - ✅ 15 registros inseridos/atualizados
+2025-08-30 18:52:44,793 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 18:52:44,802 - INFO - 🗑️ Raster limpo: brazil_coverage_1986.tif (682.6 MB liberados)
+2025-08-30 18:52:44,802 - INFO - ✅ Ano 1986 processado com sucesso!
+2025-08-30 18:52:44,802 - INFO - 
+=== [7.5%] PROCESSANDO ANO 1987 ===
+2025-08-30 18:52:46,071 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1987.tif
+2025-08-30 18:52:46,072 - INFO - Baixando dados MapBiomas para o ano 1987...
+2025-08-30 18:55:27,015 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1987.tif (0.67 GB)
+2025-08-30 18:55:27,021 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 18:55:29,225 - INFO - Gerados 15 polígonos para São João Da Boa Vista
+2025-08-30 18:55:37,149 - INFO - ✅ 15 registros inseridos/atualizados
+2025-08-30 18:55:37,161 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 18:55:37,168 - INFO - 🗑️ Raster limpo: brazil_coverage_1987.tif (683.9 MB liberados)
+2025-08-30 18:55:37,168 - INFO - ✅ Ano 1987 processado com sucesso!
+2025-08-30 18:55:37,168 - INFO - 
+=== [10.0%] PROCESSANDO ANO 1988 ===
+2025-08-30 18:55:38,387 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1988.tif
+2025-08-30 18:55:38,388 - INFO - Baixando dados MapBiomas para o ano 1988...
+2025-08-30 18:58:16,051 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1988.tif (0.67 GB)
+2025-08-30 18:58:16,057 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 18:58:18,411 - INFO - Gerados 15 polígonos para São João Da Boa Vista
+2025-08-30 18:58:26,221 - INFO - ✅ 15 registros inseridos/atualizados
+2025-08-30 18:58:26,234 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 18:58:26,240 - INFO - 🗑️ Raster limpo: brazil_coverage_1988.tif (684.5 MB liberados)
+2025-08-30 18:58:26,241 - INFO - ✅ Ano 1988 processado com sucesso!
+2025-08-30 18:58:26,241 - INFO - 
+=== [12.5%] PROCESSANDO ANO 1989 ===
+2025-08-30 18:58:27,586 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1989.tif
+2025-08-30 18:58:27,586 - INFO - Baixando dados MapBiomas para o ano 1989...
+2025-08-30 19:00:30,134 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1989.tif (0.67 GB)
+2025-08-30 19:00:30,168 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 19:00:32,836 - INFO - Gerados 15 polígonos para São João Da Boa Vista
+2025-08-30 19:00:38,778 - INFO - ✅ 15 registros inseridos/atualizados
+2025-08-30 19:00:38,787 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 19:00:38,798 - INFO - 🗑️ Raster limpo: brazil_coverage_1989.tif (687.4 MB liberados)
+2025-08-30 19:00:38,798 - INFO - ✅ Ano 1989 processado com sucesso!
+2025-08-30 19:00:38,798 - INFO - 
+=== [15.0%] PROCESSANDO ANO 1990 ===
+2025-08-30 19:00:39,923 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1990.tif
+2025-08-30 19:00:39,924 - INFO - Baixando dados MapBiomas para o ano 1990...
+2025-08-30 19:02:01,435 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1990.tif (0.67 GB)
+2025-08-30 19:02:01,441 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 19:02:04,080 - INFO - Gerados 15 polígonos para São João Da Boa Vista
+2025-08-30 19:02:09,829 - ERROR - Erro na inserção: Geometry type (Polygon) does not match column type (MultiPolygon)
+
+2025-08-30 19:02:09,839 - ERROR - Traceback: Traceback (most recent call last):
+  File "/Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/mapbiomas_processor.py", line 1089, in _insert_to_database_new
+    execute_values(
+  File "/Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/.venv/lib/python3.10/site-packages/psycopg2/extras.py", line 1299, in execute_values
+    cur.execute(b''.join(parts))
+psycopg2.errors.InvalidParameterValue: Geometry type (Polygon) does not match column type (MultiPolygon)
+
+
+2025-08-30 19:02:09,839 - ERROR - ❌ Erro no ano 1990: Geometry type (Polygon) does not match column type (MultiPolygon)
+
+2025-08-30 19:02:09,859 - INFO - 
+=== [17.5%] PROCESSANDO ANO 1991 ===
+2025-08-30 19:02:10,984 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1991.tif
+2025-08-30 19:02:10,984 - INFO - Baixando dados MapBiomas para o ano 1991...
+2025-08-30 19:04:37,270 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1991.tif (0.68 GB)
+2025-08-30 19:04:37,279 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 19:04:39,896 - INFO - Gerados 15 polígonos para São João Da Boa Vista
+2025-08-30 19:04:49,422 - ERROR - Erro na inserção: Geometry type (Polygon) does not match column type (MultiPolygon)
+
+2025-08-30 19:04:49,432 - ERROR - Traceback: Traceback (most recent call last):
+  File "/Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/mapbiomas_processor.py", line 1089, in _insert_to_database_new
+    execute_values(
+  File "/Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/.venv/lib/python3.10/site-packages/psycopg2/extras.py", line 1299, in execute_values
+    cur.execute(b''.join(parts))
+psycopg2.errors.InvalidParameterValue: Geometry type (Polygon) does not match column type (MultiPolygon)
+
+
+2025-08-30 19:04:49,432 - ERROR - ❌ Erro no ano 1991: Geometry type (Polygon) does not match column type (MultiPolygon)
+
+2025-08-30 19:04:49,444 - INFO - 
+=== [20.0%] PROCESSANDO ANO 1992 ===
+2025-08-30 19:04:50,790 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1992.tif
+2025-08-30 19:04:50,790 - INFO - Baixando dados MapBiomas para o ano 1992...

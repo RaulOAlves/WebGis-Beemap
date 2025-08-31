@@ -1,0 +1,13 @@
+2025-08-30 18:28:53,902 - INFO - ✅ MapBiomasProcessor inicializado com sucesso
+2025-08-30 18:28:53,902 - INFO - 📁 Diretório temp: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp
+2025-08-30 18:28:53,902 - INFO - 📁 Pasta rasters: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters
+2025-08-30 18:28:53,902 - INFO - 📁 Pasta clips: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/clips
+2025-08-30 18:28:53,902 - INFO - 🌐 URL base MapBiomas: https://storage.googleapis.com/mapbiomas-public/initiatives/brasil/collection_10/lulc/coverage/
+2025-08-30 18:28:53,902 - INFO - Criando tabela principal otimizada...
+2025-08-30 18:28:55,746 - INFO - ✅ Constraint única já existe
+2025-08-30 18:28:55,885 - INFO - ✅ Tabela principal criada com sucesso!
+2025-08-30 18:28:55,886 - INFO - 🚀 PROCESSANDO SÉRIE HISTÓRICA COMPLETA PARA MUNICÍPIO
+2025-08-30 18:28:55,886 - INFO - 🏛️ Município: São João da Boa Vista - SP
+2025-08-30 18:28:55,886 - INFO - 📅 Anos: 1985-2024 (40 anos)
+2025-08-30 18:28:55,886 - INFO - ⏱️ Estimativa: 40 downloads de rasters (~32.0 GB temporários)
+2025-08-30 18:28:55,886 - INFO - 🗑️ Rasters serão automaticamente removidos após cada ano

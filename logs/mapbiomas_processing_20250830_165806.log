@@ -1,0 +1,25 @@
+2025-08-30 16:58:06,264 - INFO - MapBiomasProcessor inicializado com sucesso
+2025-08-30 16:58:06,264 - INFO - Criando tabela principal otimizada...
+2025-08-30 16:58:08,142 - INFO - ✅ Tabela principal criada com sucesso!
+2025-08-30 16:58:08,142 - INFO - 🚀 Processando São João da Boa Vista - SP para o ano 2022
+2025-08-30 16:58:08,142 - INFO - Verificando tabela de hierarquia...
+2025-08-30 16:58:09,263 - INFO - ✅ Hierarquia OK - 34 classes encontradas
+2025-08-30 16:58:09,401 - INFO - Buscando município: São João da Boa Vista - SP
+2025-08-30 16:58:09,401 - INFO - Baixando municípios do estado SP...
+2025-08-30 16:58:10,737 - INFO - ✅ Município encontrado: São João Da Boa Vista (código: 3549102.0)
+2025-08-30 16:58:10,738 - INFO - Município: São João Da Boa Vista (código: 3549102.0)
+2025-08-30 16:58:11,944 - INFO - Arquivo brazil_coverage_2022.tif já existe e é válido (0.74 GB)
+2025-08-30 16:58:11,944 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 16:58:14,833 - INFO - Gerados 15 polígonos para São João Da Boa Vista
+2025-08-30 16:58:20,999 - ERROR - Erro na inserção: there is no unique or exclusion constraint matching the ON CONFLICT specification
+
+2025-08-30 16:58:21,010 - ERROR - Traceback: Traceback (most recent call last):
+  File "/Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/mapbiomas_processor.py", line 798, in _insert_to_database_new
+    execute_values(
+  File "/Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/.venv/lib/python3.10/site-packages/psycopg2/extras.py", line 1299, in execute_values
+    cur.execute(b''.join(parts))
+psycopg2.errors.InvalidColumnReference: there is no unique or exclusion constraint matching the ON CONFLICT specification
+
+
+2025-08-30 16:58:21,010 - ERROR - Erro ao processar São João da Boa Vista: there is no unique or exclusion constraint matching the ON CONFLICT specification
+

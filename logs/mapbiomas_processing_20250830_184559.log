@@ -1,0 +1,33 @@
+2025-08-30 18:45:59,180 - INFO - ✅ MapBiomasProcessor inicializado com sucesso
+2025-08-30 18:45:59,180 - INFO - 📁 Diretório temp: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp
+2025-08-30 18:45:59,181 - INFO - 📁 Pasta rasters: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters
+2025-08-30 18:45:59,181 - INFO - 📁 Pasta clips: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/clips
+2025-08-30 18:45:59,181 - INFO - 🌐 URL base MapBiomas: https://storage.googleapis.com/mapbiomas-public/initiatives/brasil/collection_10/lulc/coverage/
+2025-08-30 18:45:59,181 - INFO - Criando tabela principal otimizada...
+2025-08-30 18:46:01,015 - INFO - ✅ Constraint única já existe
+2025-08-30 18:46:01,153 - INFO - ✅ Tabela principal criada com sucesso!
+2025-08-30 18:46:01,153 - INFO - 🚀 PROCESSANDO SÉRIE HISTÓRICA COMPLETA PARA MUNICÍPIO
+2025-08-30 18:46:01,153 - INFO - 🏛️ Município: São João da Boa Vista - SP
+2025-08-30 18:46:01,153 - INFO - 📅 Anos: 1985-2024 (40 anos)
+2025-08-30 18:46:01,153 - INFO - ⏱️ Estimativa: 40 downloads de rasters (~32.0 GB temporários)
+2025-08-30 18:46:01,154 - INFO - 🗑️ Rasters serão automaticamente removidos após cada ano
+2025-08-30 18:46:06,335 - INFO - Verificando tabela de hierarquia...
+2025-08-30 18:46:07,455 - INFO - ✅ Hierarquia OK - 39 classes encontradas
+2025-08-30 18:46:07,598 - INFO - Buscando município: São João da Boa Vista - SP
+2025-08-30 18:46:07,599 - INFO - Baixando municípios do estado SP...
+2025-08-30 18:46:08,918 - INFO - ✅ Município encontrado: São João Da Boa Vista (código: 3549102.0)
+2025-08-30 18:46:08,919 - INFO - ✅ Município encontrado: São João Da Boa Vista (código: 3549102.0)
+2025-08-30 18:46:08,919 - INFO - 
+=== [2.5%] PROCESSANDO ANO 1985 ===
+2025-08-30 18:46:10,438 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1985.tif
+2025-08-30 18:46:10,608 - INFO - Arquivo brazil_coverage_1985.tif já existe e é válido (0.34 GB)
+2025-08-30 18:46:10,609 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 18:46:10,656 - ERROR - Erro no recorte: Read failed. See previous exception for details.
+2025-08-30 18:46:10,660 - ERROR - Erro no recorte simplificado: Read failed. See previous exception for details.
+2025-08-30 18:46:10,660 - WARNING - Sem dados para São João Da Boa Vista
+2025-08-30 18:46:10,660 - INFO - 🗑️ Raster limpo: brazil_coverage_1985.tif (351.0 MB liberados)
+2025-08-30 18:46:10,661 - INFO - ✅ Ano 1985 processado com sucesso!
+2025-08-30 18:46:10,661 - INFO - 
+=== [5.0%] PROCESSANDO ANO 1986 ===
+2025-08-30 18:46:11,788 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1986.tif
+2025-08-30 18:46:11,788 - INFO - Baixando dados MapBiomas para o ano 1986...

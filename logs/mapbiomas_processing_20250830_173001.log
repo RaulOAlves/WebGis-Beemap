@@ -1,0 +1,30 @@
+2025-08-30 17:30:01,701 - INFO - MapBiomasProcessor inicializado com sucesso
+2025-08-30 17:30:01,701 - INFO - Criando tabela principal otimizada...
+2025-08-30 17:30:03,706 - INFO - ✅ Constraint única já existe
+2025-08-30 17:30:03,845 - INFO - ✅ Tabela principal criada com sucesso!
+2025-08-30 17:30:03,845 - INFO - 🚀 Processando São João da Boa Vista - SP para o ano 2022
+2025-08-30 17:30:03,845 - INFO - Verificando tabela de hierarquia...
+2025-08-30 17:30:04,974 - INFO - ✅ Hierarquia OK - 34 classes encontradas
+2025-08-30 17:30:05,112 - INFO - Buscando município: São João da Boa Vista - SP
+2025-08-30 17:30:05,112 - INFO - Baixando municípios do estado SP...
+2025-08-30 17:30:06,720 - INFO - ✅ Município encontrado: São João Da Boa Vista (código: 3549102.0)
+2025-08-30 17:30:06,721 - INFO - Município: São João Da Boa Vista (código: 3549102.0)
+2025-08-30 17:30:08,031 - INFO - Município São João Da Boa Vista já processado para 2022
+2025-08-30 17:30:08,031 - INFO - 🚀 Processando São João da Boa Vista - SP para o ano 2023
+2025-08-30 17:30:08,031 - INFO - Verificando tabela de hierarquia...
+2025-08-30 17:30:09,390 - INFO - ✅ Hierarquia OK - 34 classes encontradas
+2025-08-30 17:30:09,551 - INFO - Buscando município: São João da Boa Vista - SP
+2025-08-30 17:30:09,551 - INFO - Baixando municípios do estado SP...
+2025-08-30 17:30:09,561 - INFO - ✅ Município encontrado: São João Da Boa Vista (código: 3549102.0)
+2025-08-30 17:30:09,562 - INFO - Município: São João Da Boa Vista (código: 3549102.0)
+2025-08-30 17:30:11,013 - INFO - Arquivo brazil_coverage_2023.tif já existe e é válido (0.33 GB)
+2025-08-30 17:30:11,014 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 17:30:11,059 - ERROR - Erro no recorte: Read failed. See previous exception for details.
+2025-08-30 17:30:11,062 - ERROR - Erro no recorte simplificado: Read failed. See previous exception for details.
+2025-08-30 17:30:11,062 - WARNING - Sem dados para São João Da Boa Vista
+2025-08-30 17:30:11,062 - INFO - ✅ São João Da Boa Vista processado com sucesso para 2023
+2025-08-30 17:30:11,062 - INFO - Buscando município: São João da Boa Vista - SP
+2025-08-30 17:30:11,062 - INFO - Baixando municípios do estado SP...
+2025-08-30 17:30:11,066 - INFO - ✅ Município encontrado: São João Da Boa Vista (código: 3549102.0)
+2025-08-30 17:30:11,066 - INFO - Gerando estatísticas para município 3549102.0...
+2025-08-30 17:30:12,369 - INFO - ✅ Estatísticas geradas: 0 registros

@@ -1,0 +1,416 @@
+2025-08-30 19:20:34,019 - INFO - ✅ MapBiomasProcessor inicializado com sucesso
+2025-08-30 19:20:34,019 - INFO - 📁 Diretório temp: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp
+2025-08-30 19:20:34,019 - INFO - 📁 Pasta rasters: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters
+2025-08-30 19:20:34,019 - INFO - 📁 Pasta clips: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/clips
+2025-08-30 19:20:34,019 - INFO - 🌐 URL base MapBiomas: https://storage.googleapis.com/mapbiomas-public/initiatives/brasil/collection_10/lulc/coverage/
+2025-08-30 19:20:34,019 - INFO - Criando tabela principal otimizada...
+2025-08-30 19:20:36,058 - INFO - ✅ Constraint única já existe
+2025-08-30 19:20:36,199 - INFO - ✅ Tabela principal criada com sucesso!
+2025-08-30 19:20:36,200 - INFO - 🚀 PROCESSANDO SÉRIE HISTÓRICA COMPLETA PARA MUNICÍPIO
+2025-08-30 19:20:36,200 - INFO - 🏛️ Município: São João da Boa Vista - SP
+2025-08-30 19:20:36,200 - INFO - 📅 Anos: 1985-2024 (40 anos)
+2025-08-30 19:20:36,200 - INFO - ⏱️ Estimativa: 40 downloads de rasters (~32.0 GB temporários)
+2025-08-30 19:20:36,200 - INFO - 🗑️ Rasters serão automaticamente removidos após cada ano
+2025-08-30 19:20:40,648 - INFO - Verificando tabela de hierarquia...
+2025-08-30 19:20:41,900 - INFO - ✅ Hierarquia OK - 39 classes encontradas
+2025-08-30 19:20:42,044 - INFO - Buscando município: São João da Boa Vista - SP
+2025-08-30 19:20:42,044 - INFO - Baixando municípios do estado SP...
+2025-08-30 19:20:44,059 - INFO - ✅ Município encontrado: São João Da Boa Vista (código: 3549102.0)
+2025-08-30 19:20:44,059 - INFO - ✅ Município encontrado: São João Da Boa Vista (código: 3549102.0)
+2025-08-30 19:20:44,060 - INFO - 
+=== [2.5%] PROCESSANDO ANO 1985 ===
+2025-08-30 19:20:45,326 - INFO - ✅ Ano 1985 já processado - pulando
+2025-08-30 19:20:45,326 - INFO - 
+=== [5.0%] PROCESSANDO ANO 1986 ===
+2025-08-30 19:20:46,599 - INFO - ✅ Ano 1986 já processado - pulando
+2025-08-30 19:20:46,599 - INFO - 
+=== [7.5%] PROCESSANDO ANO 1987 ===
+2025-08-30 19:20:47,835 - INFO - ✅ Ano 1987 já processado - pulando
+2025-08-30 19:20:47,835 - INFO - 
+=== [10.0%] PROCESSANDO ANO 1988 ===
+2025-08-30 19:20:49,085 - INFO - ✅ Ano 1988 já processado - pulando
+2025-08-30 19:20:49,095 - INFO - 
+=== [12.5%] PROCESSANDO ANO 1989 ===
+2025-08-30 19:20:50,291 - INFO - ✅ Ano 1989 já processado - pulando
+2025-08-30 19:20:50,292 - INFO - 
+=== [15.0%] PROCESSANDO ANO 1990 ===
+2025-08-30 19:20:51,780 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1990.tif
+2025-08-30 19:20:51,857 - INFO - Arquivo brazil_coverage_1990.tif já existe e é válido (0.67 GB)
+2025-08-30 19:20:51,857 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 19:20:54,333 - INFO - Gerados 15 polígonos para São João Da Boa Vista
+2025-08-30 19:21:01,674 - INFO - ✅ 15 registros inseridos/atualizados
+2025-08-30 19:21:01,687 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 19:21:01,693 - INFO - 🗑️ Raster limpo: brazil_coverage_1990.tif (688.4 MB liberados)
+2025-08-30 19:21:01,693 - INFO - ✅ Ano 1990 processado com sucesso!
+2025-08-30 19:21:01,693 - INFO - 
+=== [17.5%] PROCESSANDO ANO 1991 ===
+2025-08-30 19:21:03,115 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1991.tif
+2025-08-30 19:21:03,116 - INFO - Baixando dados MapBiomas para o ano 1991...
+2025-08-30 19:23:06,543 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1991.tif (0.68 GB)
+2025-08-30 19:23:06,549 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 19:23:09,309 - INFO - Gerados 15 polígonos para São João Da Boa Vista
+2025-08-30 19:23:15,061 - INFO - ✅ 15 registros inseridos/atualizados
+2025-08-30 19:23:15,073 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 19:23:15,080 - INFO - 🗑️ Raster limpo: brazil_coverage_1991.tif (692.7 MB liberados)
+2025-08-30 19:23:15,080 - INFO - ✅ Ano 1991 processado com sucesso!
+2025-08-30 19:23:15,080 - INFO - 
+=== [20.0%] PROCESSANDO ANO 1992 ===
+2025-08-30 19:23:16,205 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1992.tif
+2025-08-30 19:23:16,206 - INFO - Baixando dados MapBiomas para o ano 1992...
+2025-08-30 19:24:38,458 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1992.tif (0.68 GB)
+2025-08-30 19:24:38,477 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 19:24:41,274 - INFO - Gerados 14 polígonos para São João Da Boa Vista
+2025-08-30 19:24:46,945 - INFO - ✅ 14 registros inseridos/atualizados
+2025-08-30 19:24:46,952 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 19:24:46,962 - INFO - 🗑️ Raster limpo: brazil_coverage_1992.tif (695.1 MB liberados)
+2025-08-30 19:24:46,962 - INFO - ✅ Ano 1992 processado com sucesso!
+2025-08-30 19:24:46,962 - INFO - 
+=== [22.5%] PROCESSANDO ANO 1993 ===
+2025-08-30 19:24:48,080 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1993.tif
+2025-08-30 19:24:48,080 - INFO - Baixando dados MapBiomas para o ano 1993...
+2025-08-30 19:27:17,505 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1993.tif (0.68 GB)
+2025-08-30 19:27:17,511 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 19:27:20,372 - INFO - Gerados 14 polígonos para São João Da Boa Vista
+2025-08-30 19:27:26,491 - INFO - ✅ 14 registros inseridos/atualizados
+2025-08-30 19:27:26,503 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 19:27:26,510 - INFO - 🗑️ Raster limpo: brazil_coverage_1993.tif (695.7 MB liberados)
+2025-08-30 19:27:26,510 - INFO - ✅ Ano 1993 processado com sucesso!
+2025-08-30 19:27:26,510 - INFO - 
+=== [25.0%] PROCESSANDO ANO 1994 ===
+2025-08-30 19:27:27,628 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1994.tif
+2025-08-30 19:27:27,628 - INFO - Baixando dados MapBiomas para o ano 1994...
+2025-08-30 19:29:31,048 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1994.tif (0.68 GB)
+2025-08-30 19:29:31,371 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 19:29:34,288 - INFO - Gerados 14 polígonos para São João Da Boa Vista
+2025-08-30 19:29:42,086 - INFO - ✅ 14 registros inseridos/atualizados
+2025-08-30 19:29:42,100 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 19:29:42,108 - INFO - 🗑️ Raster limpo: brazil_coverage_1994.tif (696.3 MB liberados)
+2025-08-30 19:29:42,108 - INFO - ✅ Ano 1994 processado com sucesso!
+2025-08-30 19:29:42,108 - INFO - 
+=== [27.5%] PROCESSANDO ANO 1995 ===
+2025-08-30 19:29:43,373 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1995.tif
+2025-08-30 19:29:43,373 - INFO - Baixando dados MapBiomas para o ano 1995...
+2025-08-30 19:32:40,091 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1995.tif (0.68 GB)
+2025-08-30 19:32:40,145 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 19:32:42,998 - INFO - Gerados 14 polígonos para São João Da Boa Vista
+2025-08-30 19:32:52,348 - INFO - ✅ 14 registros inseridos/atualizados
+2025-08-30 19:32:52,362 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 19:32:52,369 - INFO - 🗑️ Raster limpo: brazil_coverage_1995.tif (698.9 MB liberados)
+2025-08-30 19:32:52,369 - INFO - ✅ Ano 1995 processado com sucesso!
+2025-08-30 19:32:52,369 - INFO - 
+=== [30.0%] PROCESSANDO ANO 1996 ===
+2025-08-30 19:32:53,549 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1996.tif
+2025-08-30 19:32:53,550 - INFO - Baixando dados MapBiomas para o ano 1996...
+2025-08-30 19:35:29,612 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1996.tif (0.68 GB)
+2025-08-30 19:35:29,622 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 19:35:32,547 - INFO - Gerados 14 polígonos para São João Da Boa Vista
+2025-08-30 19:35:40,027 - INFO - ✅ 14 registros inseridos/atualizados
+2025-08-30 19:35:40,033 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 19:35:40,052 - INFO - 🗑️ Raster limpo: brazil_coverage_1996.tif (700.7 MB liberados)
+2025-08-30 19:35:40,052 - INFO - ✅ Ano 1996 processado com sucesso!
+2025-08-30 19:35:40,052 - INFO - 
+=== [32.5%] PROCESSANDO ANO 1997 ===
+2025-08-30 19:35:41,399 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1997.tif
+2025-08-30 19:35:41,399 - INFO - Baixando dados MapBiomas para o ano 1997...
+2025-08-30 19:38:28,706 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1997.tif (0.69 GB)
+2025-08-30 19:38:28,711 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 19:38:31,346 - INFO - Gerados 14 polígonos para São João Da Boa Vista
+2025-08-30 19:38:38,441 - INFO - ✅ 14 registros inseridos/atualizados
+2025-08-30 19:38:38,456 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 19:38:38,465 - INFO - 🗑️ Raster limpo: brazil_coverage_1997.tif (702.4 MB liberados)
+2025-08-30 19:38:38,465 - INFO - ✅ Ano 1997 processado com sucesso!
+2025-08-30 19:38:38,465 - INFO - 
+=== [35.0%] PROCESSANDO ANO 1998 ===
+2025-08-30 19:38:39,722 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1998.tif
+2025-08-30 19:38:39,722 - INFO - Baixando dados MapBiomas para o ano 1998...
+2025-08-30 19:42:17,226 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1998.tif (0.68 GB)
+2025-08-30 19:42:17,236 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 19:42:19,763 - INFO - Gerados 14 polígonos para São João Da Boa Vista
+2025-08-30 19:42:27,078 - INFO - ✅ 14 registros inseridos/atualizados
+2025-08-30 19:42:27,094 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 19:42:27,108 - INFO - 🗑️ Raster limpo: brazil_coverage_1998.tif (699.8 MB liberados)
+2025-08-30 19:42:27,108 - INFO - ✅ Ano 1998 processado com sucesso!
+2025-08-30 19:42:27,109 - INFO - 
+=== [37.5%] PROCESSANDO ANO 1999 ===
+2025-08-30 19:42:28,398 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1999.tif
+2025-08-30 19:42:28,398 - INFO - Baixando dados MapBiomas para o ano 1999...
+2025-08-30 19:45:12,031 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1999.tif (0.69 GB)
+2025-08-30 19:45:12,040 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 19:45:14,507 - INFO - Gerados 15 polígonos para São João Da Boa Vista
+2025-08-30 19:45:22,352 - INFO - ✅ 15 registros inseridos/atualizados
+2025-08-30 19:45:22,369 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 19:45:22,379 - INFO - 🗑️ Raster limpo: brazil_coverage_1999.tif (702.1 MB liberados)
+2025-08-30 19:45:22,379 - INFO - ✅ Ano 1999 processado com sucesso!
+2025-08-30 19:45:22,379 - INFO - 
+=== [40.0%] PROCESSANDO ANO 2000 ===
+2025-08-30 19:45:23,751 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2000.tif
+2025-08-30 19:45:23,752 - INFO - Baixando dados MapBiomas para o ano 2000...
+2025-08-30 19:47:05,403 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2000.tif (0.68 GB)
+2025-08-30 19:47:05,416 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 19:47:07,942 - INFO - Gerados 15 polígonos para São João Da Boa Vista
+2025-08-30 19:47:18,821 - INFO - ✅ 15 registros inseridos/atualizados
+2025-08-30 19:47:18,834 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 19:47:18,845 - INFO - 🗑️ Raster limpo: brazil_coverage_2000.tif (700.4 MB liberados)
+2025-08-30 19:47:18,845 - INFO - ✅ Ano 2000 processado com sucesso!
+2025-08-30 19:47:18,845 - INFO - 
+=== [42.5%] PROCESSANDO ANO 2001 ===
+2025-08-30 19:47:20,519 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2001.tif
+2025-08-30 19:47:20,520 - INFO - Baixando dados MapBiomas para o ano 2001...
+2025-08-30 19:49:36,766 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2001.tif (0.68 GB)
+2025-08-30 19:49:36,776 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 19:49:39,278 - INFO - Gerados 15 polígonos para São João Da Boa Vista
+2025-08-30 19:49:45,212 - INFO - ✅ 15 registros inseridos/atualizados
+2025-08-30 19:49:45,237 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 19:49:45,246 - INFO - 🗑️ Raster limpo: brazil_coverage_2001.tif (699.2 MB liberados)
+2025-08-30 19:49:45,246 - INFO - ✅ Ano 2001 processado com sucesso!
+2025-08-30 19:49:45,246 - INFO - 
+=== [45.0%] PROCESSANDO ANO 2002 ===
+2025-08-30 19:49:46,374 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2002.tif
+2025-08-30 19:49:46,374 - INFO - Baixando dados MapBiomas para o ano 2002...
+2025-08-30 19:51:55,768 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2002.tif (0.69 GB)
+2025-08-30 19:51:55,778 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 19:51:58,267 - INFO - Gerados 15 polígonos para São João Da Boa Vista
+2025-08-30 19:52:04,248 - INFO - ✅ 15 registros inseridos/atualizados
+2025-08-30 19:52:04,264 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 19:52:04,276 - INFO - 🗑️ Raster limpo: brazil_coverage_2002.tif (704.1 MB liberados)
+2025-08-30 19:52:04,276 - INFO - ✅ Ano 2002 processado com sucesso!
+2025-08-30 19:52:04,276 - INFO - 
+=== [47.5%] PROCESSANDO ANO 2003 ===
+2025-08-30 19:52:05,465 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2003.tif
+2025-08-30 19:52:05,467 - INFO - Baixando dados MapBiomas para o ano 2003...
+2025-08-30 19:54:15,895 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2003.tif (0.69 GB)
+2025-08-30 19:54:15,904 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 19:54:18,398 - INFO - Gerados 15 polígonos para São João Da Boa Vista
+2025-08-30 19:54:24,900 - INFO - ✅ 15 registros inseridos/atualizados
+2025-08-30 19:54:24,906 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 19:54:24,920 - INFO - 🗑️ Raster limpo: brazil_coverage_2003.tif (707.1 MB liberados)
+2025-08-30 19:54:24,920 - INFO - ✅ Ano 2003 processado com sucesso!
+2025-08-30 19:54:24,920 - INFO - 
+=== [50.0%] PROCESSANDO ANO 2004 ===
+2025-08-30 19:54:26,318 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2004.tif
+2025-08-30 19:54:26,319 - INFO - Baixando dados MapBiomas para o ano 2004...
+2025-08-30 19:56:07,269 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2004.tif (0.69 GB)
+2025-08-30 19:56:07,278 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 19:56:09,770 - INFO - Gerados 15 polígonos para São João Da Boa Vista
+2025-08-30 19:56:17,090 - INFO - ✅ 15 registros inseridos/atualizados
+2025-08-30 19:56:17,107 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 19:56:17,120 - INFO - 🗑️ Raster limpo: brazil_coverage_2004.tif (710.8 MB liberados)
+2025-08-30 19:56:17,120 - INFO - ✅ Ano 2004 processado com sucesso!
+2025-08-30 19:56:17,120 - INFO - 
+=== [52.5%] PROCESSANDO ANO 2005 ===
+2025-08-30 19:56:18,524 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2005.tif
+2025-08-30 19:56:18,524 - INFO - Baixando dados MapBiomas para o ano 2005...
+2025-08-30 19:58:43,364 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2005.tif (0.70 GB)
+2025-08-30 19:58:43,374 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 19:58:45,896 - INFO - Gerados 15 polígonos para São João Da Boa Vista
+2025-08-30 19:58:54,000 - INFO - ✅ 15 registros inseridos/atualizados
+2025-08-30 19:58:54,010 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 19:58:54,024 - INFO - 🗑️ Raster limpo: brazil_coverage_2005.tif (712.0 MB liberados)
+2025-08-30 19:58:54,024 - INFO - ✅ Ano 2005 processado com sucesso!
+2025-08-30 19:58:54,024 - INFO - 
+=== [55.0%] PROCESSANDO ANO 2006 ===
+2025-08-30 19:58:55,290 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2006.tif
+2025-08-30 19:58:55,291 - INFO - Baixando dados MapBiomas para o ano 2006...
+2025-08-30 20:01:50,209 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2006.tif (0.70 GB)
+2025-08-30 20:01:50,222 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 20:01:52,791 - INFO - Gerados 15 polígonos para São João Da Boa Vista
+2025-08-30 20:02:02,257 - INFO - ✅ 15 registros inseridos/atualizados
+2025-08-30 20:02:02,270 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 20:02:02,278 - INFO - 🗑️ Raster limpo: brazil_coverage_2006.tif (717.8 MB liberados)
+2025-08-30 20:02:02,278 - INFO - ✅ Ano 2006 processado com sucesso!
+2025-08-30 20:02:02,278 - INFO - 
+=== [57.5%] PROCESSANDO ANO 2007 ===
+2025-08-30 20:02:03,714 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2007.tif
+2025-08-30 20:02:03,715 - INFO - Baixando dados MapBiomas para o ano 2007...
+2025-08-30 20:04:37,117 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2007.tif (0.70 GB)
+2025-08-30 20:04:37,126 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 20:04:39,644 - INFO - Gerados 15 polígonos para São João Da Boa Vista
+2025-08-30 20:04:47,500 - INFO - ✅ 15 registros inseridos/atualizados
+2025-08-30 20:04:47,516 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 20:04:47,529 - INFO - 🗑️ Raster limpo: brazil_coverage_2007.tif (720.2 MB liberados)
+2025-08-30 20:04:47,529 - INFO - ✅ Ano 2007 processado com sucesso!
+2025-08-30 20:04:47,529 - INFO - 
+=== [60.0%] PROCESSANDO ANO 2008 ===
+2025-08-30 20:04:48,807 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2008.tif
+2025-08-30 20:04:48,808 - INFO - Baixando dados MapBiomas para o ano 2008...
+2025-08-30 20:07:17,994 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2008.tif (0.71 GB)
+2025-08-30 20:07:18,019 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 20:07:20,550 - INFO - Gerados 15 polígonos para São João Da Boa Vista
+2025-08-30 20:07:27,216 - INFO - ✅ 15 registros inseridos/atualizados
+2025-08-30 20:07:27,233 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 20:07:27,244 - INFO - 🗑️ Raster limpo: brazil_coverage_2008.tif (722.9 MB liberados)
+2025-08-30 20:07:27,244 - INFO - ✅ Ano 2008 processado com sucesso!
+2025-08-30 20:07:27,245 - INFO - 
+=== [62.5%] PROCESSANDO ANO 2009 ===
+2025-08-30 20:07:28,368 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2009.tif
+2025-08-30 20:07:28,369 - INFO - Baixando dados MapBiomas para o ano 2009...
+2025-08-30 20:08:39,949 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2009.tif (0.70 GB)
+2025-08-30 20:08:39,963 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 20:08:42,423 - INFO - Gerados 15 polígonos para São João Da Boa Vista
+2025-08-30 20:08:48,505 - INFO - ✅ 15 registros inseridos/atualizados
+2025-08-30 20:08:48,519 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 20:08:48,531 - INFO - 🗑️ Raster limpo: brazil_coverage_2009.tif (721.8 MB liberados)
+2025-08-30 20:08:48,531 - INFO - ✅ Ano 2009 processado com sucesso!
+2025-08-30 20:08:48,531 - INFO - 
+=== [65.0%] PROCESSANDO ANO 2010 ===
+2025-08-30 20:08:49,665 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2010.tif
+2025-08-30 20:08:49,666 - INFO - Baixando dados MapBiomas para o ano 2010...
+2025-08-30 20:10:03,593 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2010.tif (0.71 GB)
+2025-08-30 20:10:03,602 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 20:10:06,117 - INFO - Gerados 15 polígonos para São João Da Boa Vista
+2025-08-30 20:10:12,049 - INFO - ✅ 15 registros inseridos/atualizados
+2025-08-30 20:10:12,068 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 20:10:12,078 - INFO - 🗑️ Raster limpo: brazil_coverage_2010.tif (724.0 MB liberados)
+2025-08-30 20:10:12,078 - INFO - ✅ Ano 2010 processado com sucesso!
+2025-08-30 20:10:12,078 - INFO - 
+=== [67.5%] PROCESSANDO ANO 2011 ===
+2025-08-30 20:10:13,221 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2011.tif
+2025-08-30 20:10:13,221 - INFO - Baixando dados MapBiomas para o ano 2011...
+2025-08-30 20:11:45,968 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2011.tif (0.71 GB)
+2025-08-30 20:11:45,983 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 20:11:48,482 - INFO - Gerados 15 polígonos para São João Da Boa Vista
+2025-08-30 20:11:57,474 - INFO - ✅ 15 registros inseridos/atualizados
+2025-08-30 20:11:57,494 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 20:11:57,505 - INFO - 🗑️ Raster limpo: brazil_coverage_2011.tif (728.4 MB liberados)
+2025-08-30 20:11:57,505 - INFO - ✅ Ano 2011 processado com sucesso!
+2025-08-30 20:11:57,505 - INFO - 
+=== [70.0%] PROCESSANDO ANO 2012 ===
+2025-08-30 20:11:58,840 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2012.tif
+2025-08-30 20:11:58,840 - INFO - Baixando dados MapBiomas para o ano 2012...
+2025-08-30 20:14:39,888 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2012.tif (0.71 GB)
+2025-08-30 20:14:39,896 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 20:14:42,504 - INFO - Gerados 15 polígonos para São João Da Boa Vista
+2025-08-30 20:14:50,416 - INFO - ✅ 15 registros inseridos/atualizados
+2025-08-30 20:14:50,434 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 20:14:50,445 - INFO - 🗑️ Raster limpo: brazil_coverage_2012.tif (726.4 MB liberados)
+2025-08-30 20:14:50,445 - INFO - ✅ Ano 2012 processado com sucesso!
+2025-08-30 20:14:50,445 - INFO - 
+=== [72.5%] PROCESSANDO ANO 2013 ===
+2025-08-30 20:14:52,015 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2013.tif
+2025-08-30 20:14:52,015 - INFO - Baixando dados MapBiomas para o ano 2013...
+2025-08-30 20:17:59,225 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2013.tif (0.72 GB)
+2025-08-30 20:17:59,235 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 20:18:02,336 - INFO - Gerados 15 polígonos para São João Da Boa Vista
+2025-08-30 20:18:09,762 - INFO - ✅ 15 registros inseridos/atualizados
+2025-08-30 20:18:09,796 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 20:18:09,805 - INFO - 🗑️ Raster limpo: brazil_coverage_2013.tif (734.2 MB liberados)
+2025-08-30 20:18:09,805 - INFO - ✅ Ano 2013 processado com sucesso!
+2025-08-30 20:18:09,805 - INFO - 
+=== [75.0%] PROCESSANDO ANO 2014 ===
+2025-08-30 20:18:11,079 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2014.tif
+2025-08-30 20:18:11,080 - INFO - Baixando dados MapBiomas para o ano 2014...
+2025-08-30 20:20:03,569 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2014.tif (0.72 GB)
+2025-08-30 20:20:03,577 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 20:20:06,248 - INFO - Gerados 15 polígonos para São João Da Boa Vista
+2025-08-30 20:20:13,695 - INFO - ✅ 15 registros inseridos/atualizados
+2025-08-30 20:20:13,703 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 20:20:13,717 - INFO - 🗑️ Raster limpo: brazil_coverage_2014.tif (738.0 MB liberados)
+2025-08-30 20:20:13,718 - INFO - ✅ Ano 2014 processado com sucesso!
+2025-08-30 20:20:13,718 - INFO - 
+=== [77.5%] PROCESSANDO ANO 2015 ===
+2025-08-30 20:20:14,980 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2015.tif
+2025-08-30 20:20:14,981 - INFO - Baixando dados MapBiomas para o ano 2015...
+2025-08-30 20:22:47,955 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2015.tif (0.72 GB)
+2025-08-30 20:22:47,964 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 20:22:50,611 - INFO - Gerados 15 polígonos para São João Da Boa Vista
+2025-08-30 20:22:57,109 - INFO - ✅ 15 registros inseridos/atualizados
+2025-08-30 20:22:57,126 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 20:22:57,136 - INFO - 🗑️ Raster limpo: brazil_coverage_2015.tif (738.6 MB liberados)
+2025-08-30 20:22:57,137 - INFO - ✅ Ano 2015 processado com sucesso!
+2025-08-30 20:22:57,137 - INFO - 
+=== [80.0%] PROCESSANDO ANO 2016 ===
+2025-08-30 20:22:58,389 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2016.tif
+2025-08-30 20:22:58,390 - INFO - Baixando dados MapBiomas para o ano 2016...
+2025-08-30 20:24:57,446 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2016.tif (0.72 GB)
+2025-08-30 20:24:57,459 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 20:25:00,374 - INFO - Gerados 15 polígonos para São João Da Boa Vista
+2025-08-30 20:25:08,269 - INFO - ✅ 15 registros inseridos/atualizados
+2025-08-30 20:25:08,285 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 20:25:08,295 - INFO - 🗑️ Raster limpo: brazil_coverage_2016.tif (741.9 MB liberados)
+2025-08-30 20:25:08,296 - INFO - ✅ Ano 2016 processado com sucesso!
+2025-08-30 20:25:08,296 - INFO - 
+=== [82.5%] PROCESSANDO ANO 2017 ===
+2025-08-30 20:25:09,579 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2017.tif
+2025-08-30 20:25:09,580 - INFO - Baixando dados MapBiomas para o ano 2017...
+2025-08-30 20:27:58,323 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2017.tif (0.73 GB)
+2025-08-30 20:27:58,378 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 20:28:01,348 - INFO - Gerados 15 polígonos para São João Da Boa Vista
+2025-08-30 20:28:09,419 - INFO - ✅ 15 registros inseridos/atualizados
+2025-08-30 20:28:09,432 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 20:28:09,440 - INFO - 🗑️ Raster limpo: brazil_coverage_2017.tif (743.2 MB liberados)
+2025-08-30 20:28:09,440 - INFO - ✅ Ano 2017 processado com sucesso!
+2025-08-30 20:28:09,440 - INFO - 
+=== [85.0%] PROCESSANDO ANO 2018 ===
+2025-08-30 20:28:10,628 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2018.tif
+2025-08-30 20:28:10,628 - INFO - Baixando dados MapBiomas para o ano 2018...
+2025-08-30 20:29:47,503 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2018.tif (0.73 GB)
+2025-08-30 20:29:47,519 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 20:29:50,343 - INFO - Gerados 15 polígonos para São João Da Boa Vista
+2025-08-30 20:29:56,329 - INFO - ✅ 15 registros inseridos/atualizados
+2025-08-30 20:29:56,346 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 20:29:56,352 - INFO - 🗑️ Raster limpo: brazil_coverage_2018.tif (746.5 MB liberados)
+2025-08-30 20:29:56,352 - INFO - ✅ Ano 2018 processado com sucesso!
+2025-08-30 20:29:56,352 - INFO - 
+=== [87.5%] PROCESSANDO ANO 2019 ===
+2025-08-30 20:29:57,546 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2019.tif
+2025-08-30 20:29:57,547 - INFO - Baixando dados MapBiomas para o ano 2019...
+2025-08-30 20:31:16,757 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2019.tif (0.73 GB)
+2025-08-30 20:31:16,767 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 20:31:19,539 - INFO - Gerados 15 polígonos para São João Da Boa Vista
+2025-08-30 20:31:25,485 - INFO - ✅ 15 registros inseridos/atualizados
+2025-08-30 20:31:25,492 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 20:31:25,497 - INFO - 🗑️ Raster limpo: brazil_coverage_2019.tif (748.9 MB liberados)
+2025-08-30 20:31:25,497 - INFO - ✅ Ano 2019 processado com sucesso!
+2025-08-30 20:31:25,497 - INFO - 
+=== [90.0%] PROCESSANDO ANO 2020 ===
+2025-08-30 20:31:26,621 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2020.tif
+2025-08-30 20:31:26,621 - INFO - Baixando dados MapBiomas para o ano 2020...
+2025-08-30 20:33:13,870 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2020.tif (0.73 GB)
+2025-08-30 20:33:13,881 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 20:33:16,552 - INFO - Gerados 15 polígonos para São João Da Boa Vista
+2025-08-30 20:33:24,690 - INFO - ✅ 15 registros inseridos/atualizados
+2025-08-30 20:33:24,708 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 20:33:24,721 - INFO - 🗑️ Raster limpo: brazil_coverage_2020.tif (750.5 MB liberados)
+2025-08-30 20:33:24,721 - INFO - ✅ Ano 2020 processado com sucesso!
+2025-08-30 20:33:24,721 - INFO - 
+=== [92.5%] PROCESSANDO ANO 2021 ===
+2025-08-30 20:33:26,061 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2021.tif
+2025-08-30 20:33:26,062 - INFO - Baixando dados MapBiomas para o ano 2021...
+2025-08-30 20:35:33,832 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2021.tif (0.74 GB)
+2025-08-30 20:35:33,851 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 20:35:36,550 - INFO - Gerados 15 polígonos para São João Da Boa Vista
+2025-08-30 20:35:44,662 - INFO - ✅ 15 registros inseridos/atualizados
+2025-08-30 20:35:44,675 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 20:35:44,684 - INFO - 🗑️ Raster limpo: brazil_coverage_2021.tif (754.7 MB liberados)
+2025-08-30 20:35:44,684 - INFO - ✅ Ano 2021 processado com sucesso!
+2025-08-30 20:35:44,685 - INFO - 
+=== [95.0%] PROCESSANDO ANO 2022 ===
+2025-08-30 20:35:46,018 - INFO - ✅ Ano 2022 já processado - pulando
+2025-08-30 20:35:46,019 - INFO - 
+=== [97.5%] PROCESSANDO ANO 2023 ===
+2025-08-30 20:35:47,386 - INFO - ✅ Ano 2023 já processado - pulando
+2025-08-30 20:35:47,387 - INFO - 
+=== [100.0%] PROCESSANDO ANO 2024 ===
+2025-08-30 20:35:48,662 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2024.tif
+2025-08-30 20:35:48,662 - INFO - Baixando dados MapBiomas para o ano 2024...
+2025-08-30 20:38:03,258 - INFO - Download concluído: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_2024.tif (0.75 GB)
+2025-08-30 20:38:03,268 - INFO - Processando raster para São João Da Boa Vista...
+2025-08-30 20:38:06,143 - INFO - Gerados 15 polígonos para São João Da Boa Vista
+2025-08-30 20:38:14,479 - INFO - ✅ 15 registros inseridos/atualizados
+2025-08-30 20:38:14,496 - INFO - ✅ Dados inseridos para São João Da Boa Vista
+2025-08-30 20:38:14,508 - INFO - 🗑️ Raster limpo: brazil_coverage_2024.tif (764.9 MB liberados)
+2025-08-30 20:38:14,508 - INFO - ✅ Ano 2024 processado com sucesso!
+2025-08-30 20:38:14,508 - INFO - 
+🎉 SÉRIE HISTÓRICA DO MUNICÍPIO FINALIZADA!
+2025-08-30 20:38:14,508 - INFO - 📊 Estatísticas finais:
+2025-08-30 20:38:14,508 - INFO -   • Anos processados: 33
+2025-08-30 20:38:14,508 - INFO -   • Anos já existentes: 7
+2025-08-30 20:38:14,508 - INFO -   • Anos com erro: 0
+2025-08-30 20:38:14,508 - INFO -   • Total: 40 anos
+2025-08-30 20:38:14,508 - INFO - Gerando estatísticas para município 3549102.0...
+2025-08-30 20:38:18,539 - INFO - ✅ Estatísticas geradas: 594 registros
+2025-08-30 20:38:18,688 - INFO - 
+📈 Dados disponíveis no banco:
+2025-08-30 20:38:18,689 - INFO -   • Anos: 1985-2024 (40 anos)
+2025-08-30 20:38:18,690 - INFO -   • Total de registros: 594
+2025-08-30 20:38:18,690 - INFO -   • Classes diferentes: 16

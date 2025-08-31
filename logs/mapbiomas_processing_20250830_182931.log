@@ -1,0 +1,23 @@
+2025-08-30 18:29:31,962 - INFO - ✅ MapBiomasProcessor inicializado com sucesso
+2025-08-30 18:29:31,962 - INFO - 📁 Diretório temp: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp
+2025-08-30 18:29:31,962 - INFO - 📁 Pasta rasters: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters
+2025-08-30 18:29:31,962 - INFO - 📁 Pasta clips: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/clips
+2025-08-30 18:29:31,962 - INFO - 🌐 URL base MapBiomas: https://storage.googleapis.com/mapbiomas-public/initiatives/brasil/collection_10/lulc/coverage/
+2025-08-30 18:29:31,962 - INFO - Criando tabela principal otimizada...
+2025-08-30 18:29:33,806 - INFO - ✅ Constraint única já existe
+2025-08-30 18:29:33,945 - INFO - ✅ Tabela principal criada com sucesso!
+2025-08-30 18:29:33,946 - INFO - 🚀 PROCESSANDO SÉRIE HISTÓRICA COMPLETA PARA MUNICÍPIO
+2025-08-30 18:29:33,946 - INFO - 🏛️ Município: São João da Boa Vista - SP
+2025-08-30 18:29:33,946 - INFO - 📅 Anos: 1985-2024 (40 anos)
+2025-08-30 18:29:33,946 - INFO - ⏱️ Estimativa: 40 downloads de rasters (~32.0 GB temporários)
+2025-08-30 18:29:33,946 - INFO - 🗑️ Rasters serão automaticamente removidos após cada ano
+2025-08-30 18:29:42,782 - INFO - Verificando tabela de hierarquia...
+2025-08-30 18:29:43,925 - INFO - ✅ Hierarquia OK - 39 classes encontradas
+2025-08-30 18:29:44,064 - INFO - Buscando município: São João da Boa Vista - SP
+2025-08-30 18:29:44,064 - INFO - Baixando municípios do estado SP...
+2025-08-30 18:29:45,158 - INFO - ✅ Município encontrado: São João Da Boa Vista (código: 3549102.0)
+2025-08-30 18:29:45,158 - INFO - ✅ Município encontrado: São João Da Boa Vista (código: 3549102.0)
+2025-08-30 18:29:45,158 - INFO - 
+=== [2.5%] PROCESSANDO ANO 1985 ===
+2025-08-30 18:29:46,276 - INFO - 🔍 Verificando arquivo: /Volumes/Externo_Mac/00_Projetos/Projetos_Gis/WebGis-Beemap/production/temp/rasters/brazil_coverage_1985.tif
+2025-08-30 18:29:46,276 - INFO - Baixando dados MapBiomas para o ano 1985...
